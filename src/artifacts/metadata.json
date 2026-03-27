@@ -1,0 +1,39 @@
+{
+  "target_col": "readmitted_30d",
+  "id_col": "patient_id",
+  "date_col": "admission_date",
+  "numeric_cols": [
+    "age",
+    "length_of_stay_days",
+    "charlson_comorbidity_index",
+    "prior_admissions_1yr",
+    "n_medications_discharge",
+    "glucose_level_mgdl",
+    "blood_pressure_systolic",
+    "sodium_meql",
+    "creatinine_mgdl",
+    "haemoglobin_gdl"
+  ],
+  "categorical_cols": [
+    "gender",
+    "admission_type",
+    "discharge_destination",
+    "discharge_day_of_week",
+    "insurance_type"
+  ],
+  "engineered_numeric_cols": [
+    "admission_year",
+    "admission_month",
+    "admission_dayofweek"
+  ],
+  "best_val_auc": 0.9515895953757225,
+  "threshold": 0.84,
+  "best_val_f1": 0.6901408450704225,
+  "best_val_precision": 0.6621621621621622,
+  "best_val_recall": 0.7205882352941176,
+  "hidden_dims": [
+    64,
+    32
+  ],
+  "dropout": 0.25
+}
